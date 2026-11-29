@@ -1,0 +1,10 @@
+fabric-cli-git
+gray-git
+hyprshade
+nessus
+python-fabric-git
+qview
+visual-studio-code-bin
+wlogout
+yay
+yay-debug
